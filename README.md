@@ -36,6 +36,10 @@ This project demonstrates a simple object detection workflow using TensorFlow, b
 8. Visualizes sample images with predicted and ground-truth bounding boxes.
 9. Computes intersection-over-union (IoU) between predicted boxes and truth boxes.
 
+<img width="1570" height="350" alt="download (5)" src="https://github.com/user-attachments/assets/92390f98-9e2d-409f-81eb-d9b2c6b10076" />
+
+
+
 ## Key implementation details
 
 - The notebook uses `tf.distribute.get_strategy()` to detect available devices and multiply the batch size accordingly.
@@ -67,16 +71,16 @@ This project demonstrates a simple object detection workflow using TensorFlow, b
 
 ## Screenshot / Attachments
 
-Add your downloaded images here once available:
+<img width="565" height="435" alt="download (2)" src="https://github.com/user-attachments/assets/eac1f4e6-f657-4fc8-b26a-e1251dc52d38" />
 
-- `screenshot-1.png` - description of image 1
-- `screenshot-2.png` - description of image 2
+<img width="556" height="435" alt="download (3)" src="https://github.com/user-attachments/assets/3d347d0c-b1c7-4425-a9f6-662dce48ba56" />
 
-You can embed images in Markdown like this:
+<img width="547" height="435" alt="download (4)" src="https://github.com/user-attachments/assets/4e47c0c3-b0a9-4d1d-ad10-9ebdfbeb9dc9" />
 
-```md
-![Sample prediction](images/screenshot-1.png)
-```
+<img width="1117" height="698" alt="Screenshot 2026-06-13 103147" src="https://github.com/user-attachments/assets/766b6620-17e6-4230-a027-f877c25e738c" />
+
+
+
 
 ## File list
 
